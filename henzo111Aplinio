@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>História da Subaru e seu Fundador</title>
+    <style>
+        /* Estilização Geral */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f9;
+            color: #333;
+        }
+
+        /* Cabeçalho */
+        header {
+            background-color: #003366; /* Azul Subaru */
+            color: #ffffff;
+            padding: 2rem 1rem;
+            text-align: center;
+            border-bottom: 5px solid #e6b800; /* Detalhe em Dourado */
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            margin: 0.5rem 0 0 0;
+            font-style: italic;
+            color: #d1e0f0;
+        }
+
+        /* Container Principal */
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        /* Seções */
+        section {
+            background: #ffffff;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #003366;
+            border-bottom: 2px solid #003366;
+            padding-bottom: 0.5rem;
+            margin-top: 0;
+        }
+
+        /* Destaques (Blockquote) */
+        blockquote {
+            background-color: #e6f0fa;
+            border-left: 5px solid #003366;
+            margin: 1.5rem 0;
+            padding: 1rem;
+            font-style: italic;
+        }
+
+        /* Lista de Curiosidades */
+        ul {
+            list-index: none;
+            padding-left: 1.2rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        /* Rodapé */
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background-color: #222;
+            color: #fff;
+            font-size: 0.9rem;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>SUBARU</h1>
+        <p>A história das Plêiades e a visão de Kenji Kita</p>
+    </header>
+
+    <div class="container">
+
+        <section id="sobre-a-marca">
+            <h2>A Origem da Subaru</h2>
+            <p>A <strong>Subaru</strong> é a divisão automobilística da <em>Subaru Corporation</em> (antiga Fuji Heavy Industries). Fundada oficialmente na década de 1950, a marca ganhou fama mundial por sua engenharia de precisão, tração integral simétrica (Symmetrical AWD) e os motores Boxer de cilindros opostos.</p>
+            
+            <blockquote>
+                <strong>Você sabia?</strong> O nome "Subaru" é a palavra japonesa para o aglomerado estelar das Plêiades (M45). O logotipo da marca mostra as seis estrelas visíveis a olho nu, simbolizando a fusão das seis empresas que se uniram para formar a Fuji Heavy Industries.
+            </blockquote>
+        </section>
+
+        <section id="o-fundador">
+            <h2>O Fundador: Kenji Kita</h2>
+            <p>O homem por trás do nascimento da Subaru foi <strong>Kenji Kita</strong>, o então presidente da Fuji Heavy Industries. Kita era um homem de visão que acreditava fervorosamente que o Japão do pós-guerra precisava de carros acessíveis, porém robustos e de alta qualidade.</p>
+            
+            <p>Foi dele a insistência para que a empresa entrasse no ramo de fabricação de automóveis. Kita foi pessoalmente responsável por escolher o nome "Subaru". Quando o primeiro protótipo de passageiros da empresa (o P-1) estava sendo desenvolvido, ele pediu sugestões de nomes, mas nenhum o agradou. Ele então escolheu o nome que vinha do fundo de seu coração: Subaru, uma homenagem às estrelas que guiam os navegantes.</p>
+        </section>
+
+        <section id="marcos">
+            <h2>Pilares da Identidade Subaru</h2>
+            <ul>
+                <li><strong>1954:</strong> Criação do protótipo Subaru P-1 (Subaru 1500).</li>
+                <li><strong>Subaru 360:</strong> Lançado em 1958, foi o primeiro carro produzido em massa da marca, tornando-se um ícone no Japão.</li>
+                <li><strong>Tradição Boxer:</strong> Uso de motores com cilindros horizontalmente opostos, oferecendo menor centro de gravidade.</li>
+                <li><strong>Rali (WRC):</strong> Legado lendário nas competições de rali com o modelo Impreza WRX.</li>
+            </ul>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Página Informativa sobre a Subaru. Criado para fins educacionais.</p>
+    </footer>
+
+</body>
+</html>
